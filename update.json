@@ -42,7 +42,7 @@
     "zoteromagic@zoterocn.com": {
       "updates": [
         {
-          "version": "99.8.16",
+          "version": "99.9.0",
           "update_link": "https://raw.githubusercontent.com/updataperson/uoperson/main/mupdate.xpi",
           "applications": {
             "zotero": {
